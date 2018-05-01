@@ -6,24 +6,11 @@ GIF here!
 
 This wiki serves as our documentation for our Year 1 Project for Goldsmiths Creative Computing. Please use the contents table listed below : 
 
-What is it?
-
-Documentation on the intended audience / intended outcomes / background research. 
-
-Documentation of your creative process, aesthetic choices - the thought behind your decisions. 
-
-A link to or documentation of your code.
-
-A link to video documentation.
-
-Links to clearly labelled executables (where appropriate). 
-
-A commentary on your build including problems you encountered and how you solved them. 
-
-An evaluation of your project. (i.e. How successful it was and how you know this.) 
-
-Appropriate references and bibliography.
-
-Ideally your pdf will include attractive content such as screen shots and video footage. 
-
-Optionally you may link to an external site dedicated for your project and put the above documentation there. 
+* Home
+* Development : 
+   1. [Chapter 1 : What is it](https://github.com/effeect/Year1Project/wiki/Chapter-1-:-What-is-it%3F)
+   2. [Chapter 2 : Audiences, outcomes and research](https://github.com/effeect/Year1Project/wiki/Chapter-2-:-Intended-audience,-intended-outcomes-and-Background-Research)
+   3. [Chapter 3 : soundDesign.js Development (Creative Process)](https://github.com/effeect/Year1Project/wiki/Chapter-3-:-soundDesign.js-Development-(Creative-Process))
+   4. [Chapter 4 : Game Development](https://github.com/effeect/Year1Project/wiki/Chapter-4-:-Game-Development)
+   5. [Chapter 5 : Final Development](https://github.com/effeect/Year1Project/wiki/Chapter-5-:-Final-Development)
+* Documentation
