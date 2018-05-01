@@ -1,1 +1,2 @@
-tba
+# Introduction
+This chapter will detail the development and design choices we went with the soundDesign.js which is the sound engine that will power our game. There will be a lot of features and implementations that will be required and we also have to gurantee it will work with other javascript files since we are keeping the sound file and game file.
