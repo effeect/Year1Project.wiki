@@ -4,6 +4,6 @@ This chapter will detail the development and design choices we went with the sou
 # Reuse 
 When it came to designing the sound element, we decided to reuse code that we already did in a graphics exercise, the example which can be found here is box waves that react to the songs amplitude as the song progresses.
 
-![](https://i.imgur.com/RYXhKGs.gifv)
+![](https://i.gyazo.com/e419a9abcf3741edcbad761374d91fd1)
 
 However the amplitude is only half of the story, we needed to add Frequency elements so stuff like drums would change elements in the game world like enemy speed. 
