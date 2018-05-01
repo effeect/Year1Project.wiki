@@ -1,4 +1,4 @@
-* Introduction
+* Home
 * Development : 
    1. [Chapter One : What is it](https://github.com/effeect/Year1Project/wiki/Chapter-1-:-What-is-it%3F)
    2. [Chapter Two : Audiences, outcomes and research](https://github.com/effeect/Year1Project/wiki/Chapter-2-:-Intended-audience,-intended-outcomes-and-Background-Research)
