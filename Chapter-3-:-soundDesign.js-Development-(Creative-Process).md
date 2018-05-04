@@ -29,7 +29,7 @@ In order to achieve this, we had to create an FFT which puts the frequency of th
 
 The problem we found with this method of getting frequencies like this is that because all songs have different frequency arrangements. The good news is that P5 sound supports a function called [getEnergy](https://p5js.org/reference/#/p5.FFT/getEnergy) which allows for string values such as bass, mid and treble. We mapped these values from 0 to 100 in the soundDesign.js file but they can be remapped if needed.
 
-#Uploading Functionality
+# Uploading Functionality
 The hardest part of developing this program was the uploading functionality since it had to communicate with the HTML and the sketch.js file which will hold the game.
 
 The good news is that P5js has a built-in function specifically for file uploading called createFileInput (https://p5js.org/reference/#/p5/createFileInput ) which allows for any file type to be inserted into JavaScript. This function is often used to display images in web browsers however what we wanted to do was to make it a home for music playback.
