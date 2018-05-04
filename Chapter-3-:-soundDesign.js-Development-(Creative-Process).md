@@ -29,6 +29,10 @@ In order to achieve this, we had to create an FFT which puts the frequency of th
 
 The problem we found with this method of getting frequencies like this is that because all songs have different frequency arrangements. The good news is that P5 sound supports a function called [getEnergy](https://p5js.org/reference/#/p5.FFT/getEnergy) which allows for string values such as bass, mid and treble. We mapped these values from 0 to 100 in the soundDesign.js file but they can be remapped if needed.
 
+We then used code made available on the P5 sound reference and created a waveform example so we could see if the program was working. You can find a working version [here](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/PrototypeWithCrashing/).
+
+![](https://i.imgur.com/GEL9WOM.png)
+
 # Uploading Functionality
 The hardest part of developing this program was the uploading functionality since it had to communicate with the HTML and the sketch.js file which will hold the game.
 
@@ -39,8 +43,6 @@ However, there is minimal if not none documentation on this method, the example 
 ![Picture of Function](https://i.imgur.com/f2ww7MY.png)
 
 The good news about this trial and error mishap is that the function supports a wide range of files. We did testing with MP3, WAV and FLAC files. This was a limited test but we were impressed to say the least. There is only one problem with this sound engine.
-
-Link to Prototype
 
 # The preloading curse
 Because of the way P5 sound processes sound, it has to go through the `preload` function or the sound will simply not play or be recieved by other functions and elements of the program. What made this more irratating is that the library has to load in the whole file, which takes a couple of seconds on our computers. 
