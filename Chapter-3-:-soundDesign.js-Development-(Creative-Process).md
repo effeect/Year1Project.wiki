@@ -49,12 +49,20 @@ Because of the way P5 sound processes sound, it has to go through the `preload` 
 
 This might not sound terrible but it might be a much bigger problem if the user is processing a FLAC file which can be very high in file size or the user's computer doesn't have enough performance it could be a wait. We will cover this more in testing later on.
 
-Another issue we came across was the actual playback of the file. We intially made it so the user would click generally and the song would start. This had two flaws : 
+Another issue we came across was the actual playback of the file. In the prototype which can be found [here](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/PrototypeWithCrashing/), initially made it so the user would click generally and the song would start. This had two flaws : 
 1. There is no way to get a loading bar for the file in JavaScript to work which means the user will have no indication on how long the file will take.
-2. The one that is extremely buggy and we couldn't fix was the fact that you could just spam the button that would play the song multiple times, creating a really really strange echo bug. And fun fact, if you click it more than 20 times, you can crash your entire web browser (not recommended)
+2. The one that is extremely buggy and we couldn't fix was the fact that you could just spam the button that would play the song multiple times, creating a really really strange echo bug. And fun fact, if you click it more than 20 times, you can crash your entire web browser (not recommended).
 
-We changed it so the file will just play as soon as the file as loaded. We did this by creating a boolean
+We changed it so the file will just play as soon as the file as loaded. We did this by creating a boolean variable and when the song actually starts playing the condition is set to true and the song will only play once. The best part about this method is that the user can just change the song if they want to and the song will pause and play the new file which is loaded.
+
+For test purposes, we decided to create a stripped down version of a program. This version of the program will serve as the canvas for the game we will be working on. This example is the latest version of SoundDesign.js, this can be utilized in many diffirent ways but for our Creative Project we will be creating a game!
+
+![Final Prototype in Action](https://i.imgur.com/YpzdrLm.png)
+
+Here is a latest version 
+
 
 http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/PrototypeWithCrashing/
 
+http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/SoundDesignJsFinal/
 
