@@ -11,7 +11,7 @@ One question we received early on was that _"Is there an audience for this type 
 * [OSU!](https://osu.ppy.sh/) by Ppy Pty Ltd is a freeware music clicking rhythm game that is easily the most popular music game right now. According to it's [website](https://osu.ppy.sh/), the freeware gets easily over 15,000 players a day. Stats from the 01/05/2018 can be found [here](https://imgur.com/qMRDK9G).
 
 These games and communities show that there is an audience for games such as this. One of the major differences between the three games we have just listed and ours is that it will work through a web browser, JavaScript to be more specific. This allows for more accessibility, especially on computers with operating systems like macOS and Linux which don't support Windows-based application. And as long as you can run a web browser, you should be able to play the game.
-
+![Imgur](https://i.imgur.com/dPe3GRS.png)
 In terms of what our audience likes in these games? Well, there are multiple things that can be said when playing all of these games : 
 * All of them contains the ability to upload any music file, Audiosurf is restricted to MP3 but Audiosurf 2, AudioShield and OSU! all support a wide range of sound libraries. Audiosurf 2 even supports YouTube streaming which means you don't even have to load in a file. This is something we will need to implement since the user is given a lot of freedom, they can upload anything they want which is fantastic. 
 * All of them also have a unique visual representation of sound. For insistence, Audiosurf has visual indication that Bass is high when the racetracks in-game moves up and down, like a drum.
