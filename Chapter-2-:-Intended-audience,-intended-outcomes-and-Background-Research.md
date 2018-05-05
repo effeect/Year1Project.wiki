@@ -13,16 +13,20 @@ One question we received early on was that _"Is there an audience for this type 
 These games and communities show that there is an audience for games such as this. One of the major differences between the three games we have just listed and ours is that it will work through a web browser, JavaScript to be more specific. This allows for more accessibility, especially on computers with operating systems like macOS and Linux which don't support Windows-based application. And as long as you can run a web browser, you should be able to play the game.
 
 In terms of what our audience likes in these games? Well, there are multiple things that can be said when playing all of these games : 
-* All of them contains the ability to upload any music file, AudioSurf is restricted to MP3 but Audiosurf 2, AudioShield and OSU! all support a wide range of sound libraries. This is something we will need to implement since the user is given a lot of freedom, they can upload anything they want which is fantastic. 
-* All of them also have a unique visual representation of sound. For insistence, Audiosurf has visual indication that Bass is high when the race track in game moves up and down, like a drum.
+* All of them contains the ability to upload any music file, Audiosurf is restricted to MP3 but Audiosurf 2, AudioShield and OSU! all support a wide range of sound libraries. Audiosurf 2 even supports YouTube streaming which means you don't even have to load in a file. This is something we will need to implement since the user is given a lot of freedom, they can upload anything they want which is fantastic. 
+* All of them also have a unique visual representation of sound. For insistence, Audiosurf has visual indication that Bass is high when the racetracks in-game moves up and down, like a drum.
 
 Our intended audience for our product is people who love the combination of their own personal music taste with a game that reacts to their own taste. The age range is hard to determine since it depends on their music taste rather than the game, so we could have a wide variety of ages. We will make sure to test this later on.
 
 # Intended Outcomes (Or Goals whatever you want it to be)
 We need to make reasonable goals for the project to achieve the proposal. This list will go into detail about what we will achieve.
+1. Our program will be separated into two JavaScript files, so users can take the sound engine and use it for another program or the user can use the game and input different types of data into the game. So both Javascript files will need to communicate with each other but also be separate enough.
+2. SoundDesign.js will need to have the ability to input any music file the user wishes and desires. So wide range formats like MP3, WAV and more high-end formats like FLAC will need to be supported by the program.
+3.
+4. 
 
 # Background Research 
-The game 
+Before we begin development, we did some background research into what we are trying to achieve with this Creative Project.
 
 
 # Bibliography 
