@@ -55,14 +55,11 @@ Another issue we came across was the actual playback of the file. In the prototy
 
 We changed it so the file will just play as soon as the file as loaded. We did this by creating a boolean variable and when the song actually starts playing the condition is set to true and the song will only play once. The best part about this method is that the user can just change the song if they want to and the song will pause and play the new file which is loaded.
 
-For test purposes, we decided to create a stripped down version of a program. This version of the program will serve as the canvas for the game we will be working on. This example is the latest version of SoundDesign.js, this can be utilized in many diffirent ways but for our Creative Project we will be creating a game!
+For test purposes, we decided to create a stripped down version of a program. This version of the program will serve as the canvas for the game we will be working on. This example is the latest version of SoundDesign.js, this can be utilized in many different ways but for our Creative Project, we will be creating a game!
 
 ![Final Prototype in Action](https://i.imgur.com/YpzdrLm.png)
 
-Here is a latest version 
+Here is the [latest version](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/SoundDesignJsFinal/)
 
-
-http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/PrototypeWithCrashing/
-
-http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/SoundDesignJsFinal/
+# Bibliography 
 
