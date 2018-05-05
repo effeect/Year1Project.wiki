@@ -17,9 +17,9 @@ Chapters of the development :
 # Tools and equipment
 This project was built on JavaScript, we used multiple JS libraries, including : 
 - [p5.js](https://p5js.org/), a JS library that specializes in drawing inside JavaScript.
-- p5.dom.js, a JS library that is included with P5.js, it allows for P5 elements to interact with elements of the DOM.
-- p5.play.js, a JS library that specializes in game development, it requires p5js.
-- p5.sound.js, a JS library that specializes in sound, it requires p5js.
+- [p5.dom.js](https://p5js.org/reference/#/libraries/p5.dom), a JS library that is included with P5.js, it allows for P5 elements to interact with elements of the DOM.
+- [p5.play.js](http://p5play.molleindustria.org/), a JS library that specializes in game development, it requires p5js.
+- [p5.sound.js](https://p5js.org/reference/#/libraries/p5.sound), a JS library that specializes in sound, it requires p5js.
 
 In terms of programming tools, we developed the program using : 
 - Brackets, a free code editor which allows for live coding.
