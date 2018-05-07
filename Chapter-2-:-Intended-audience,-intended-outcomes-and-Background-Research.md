@@ -26,9 +26,6 @@ We need to make reasonable goals for the project to achieve the proposal. This l
 3. The game will be using originally created assets and the game will do it's best to showcase the power of the sound engine that we have created.
 4. The program must be able to run on all major browsers (Chrome, Firefox, Edge) and desktop operating systems (Windows 10, Mac OSX and Linux (Ubuntu)) so any range of user can enjoy the program.
 
-# Background Research 
-Before we begin development, we did some background research into what we are trying to achieve with this Creative Project.
-
 
 # Bibliography 
 Most of the references found on this page are websites only.
