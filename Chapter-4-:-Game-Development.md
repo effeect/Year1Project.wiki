@@ -20,15 +20,34 @@ There is a lot of custom functions we used that are available in P5.play that ar
 3. `createSprite()` is an essential function that is evident throughout the program, the sprite is stored inside a variable and the sprite supports a multitude of functions such as `overlap` and `collide` which are both incredibly useful since we don't have to write the rules for collision for the sprite, the library does the heavy lifting for us!
 
 # Art Style
-To briefly touch on it, we decided to use a mix of images that Tamas created himself plus some basic images that fall under the creative commons license. A list of used assets can be found here.
+To briefly touch on it, we decided to use [pixelart](https://www.pixilart.com/draw) which is a browser-based painting program which creates pixel art. With this tool, we started creating assets for everything in the game since we wanted to create a specific style. We made sure that the assets were a high resolution, this is so that the game can scale to higher resolutions and look fine for the most part.
+
+We did use placeholder images we found online for some of the earlier prototypes but the final version of this program contains everything.
 
 # Bugs, Bugs and Bugs
 
-Link to prototype
+Our early version of the game can be found here[here] http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/EarlyPrototype/
 
-At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and even a coin system. However from the limited testing of this prototype there is a laundry list of problems that we reported : 
+At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and even a coin system. However, from the limited testing of this prototype, there is a laundry list of problems that we found : 
+
 - Character seems to be falling under the ground for no apparent reason
--  
+- Frame Skipping
+- The player doesn't always die
+- Collision issues
+- Performance issues (almost a gigabyte of RAM during play)
 
-We thought of an idea that we touched in our graphics module, using p5 filters as a way of making already existing assets change and react to our actions, there is a list of filters that can be found here : 
-We also decided that it might a good idea making the background a little more simple but create a more reacting background. We also decided to create a little sun that would change when the treble levels in the song start to appear. 
+![Imgur](https://i.imgur.com/nxgqAOA.jpg)
+
+We managed to mostly fix most of these issues we experienced during our testing : 
+- In order to fix the character falling under the ground bug, we simply noticed that our ground collision worked on a `==` basis so sometimes the velocity and gravity built up by the character falling would cause the character to just fall through, we fixed this by using `<` and `>` as reference points to fix the problem.
+- Frame Skipping seemed to be caused by the ground bug, we think the frame skipping was another effect.
+- The player not always dying was caused by using `==` instead of `>`, because of the values we used for damage and coins, we made two different values, 10 and 20. The problem occurred when you had 10 health left but you get hit by a 20 health point enemy, it would just end up going under the value.
+- Collision issues seemed to be an ongoing theme of the game and we fixed some of them by adjusting the collision points of the sprites, however, due to the level generation according to sound it's really difficult to find collision bugs since each level will be slightly different for each user.
+- Performance issues were caused not by the loading of things in the draw loop but an issue with the links to soundDesign.js. Because of the way we developed the js files, we made it so that the sound values are updating 60 times a second, now this matches with the gameplay `frameRate` which is 60 frames per second but the soundDesign.js functions where causing a lot of stress on the RAM because it was being added on top of the load. Now we could make the soundDesign.js functions work where they update once a second but it would look very unsmooth, we decided to create a variable called `frameBuffer` and create a loop that resets after 60 counts, and this would make it so that `soundDraw` would only execute 30 times a second which would result in the music processing to run at 30 frames per second and the game running at 60fps. It isn't as smooth but it's a worthy comprmise since we cut a third of our memory usage with the method. 
+
+# A quick word on AudioContext
+As of 10/05/2018, there has been a new feature added into 
+
+# Experiments and other ideas
+
+# Final tweaks
