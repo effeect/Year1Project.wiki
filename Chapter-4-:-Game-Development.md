@@ -22,11 +22,13 @@ There is a lot of custom functions we used that are available in P5.play that ar
 # Art Style
 To briefly touch on it, we decided to use a mix of images that Tamas created himself plus some basic images that fall under the creative commons license. A list of used assets can be found here.
 
-# Making the world react
+# Bugs, Bugs and Bugs
 
 Link to prototype
 
-At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and we did tie some elements of the game already to the sound such as speed. But we wanted more indication that the user was seeing the music react.
+At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and even a coin system. However from the limited testing of this prototype there is a laundry list of problems that we reported : 
+- Character seems to be falling under the ground for no apparent reason
+-  
 
 We thought of an idea that we touched in our graphics module, using p5 filters as a way of making already existing assets change and react to our actions, there is a list of filters that can be found here : 
 We also decided that it might a good idea making the background a little more simple but create a more reacting background. We also decided to create a little sun that would change when the treble levels in the song start to appear. 
