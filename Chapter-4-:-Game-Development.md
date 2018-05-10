@@ -24,6 +24,8 @@ To briefly touch on it, we decided to use a mix of images that Tamas created him
 
 # Making the world react
 
+Link to prototype
+
 At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and we did tie some elements of the game already to the sound such as speed. But we wanted more indication that the user was seeing the music react.
 
 We thought of an idea that we touched in our graphics module, using p5 filters as a way of making already existing assets change and react to our actions, there is a list of filters that can be found here : 
