@@ -17,10 +17,14 @@ There is a lot of custom functions we used that are available in P5.play that ar
 ![Imgur](https://i.imgur.com/6DLeC5h.png)
 2. We used a function called `Group()`, a group acts as an array for sprites, this means you can group up sprites so that every coin in the world could collide with the player just in one line of code instead calling out every coin possible in the game.
 ![Imgur](https://i.imgur.com/TrkumoK.png)
-3. `createSprite()` is an essnetial function that is evident throughout the program, the sprite is stored inside a variable and the sprite supports a multitude of functions such as `overlap` and `collide` which are both incredibly useful since we don't have to write the rules for collision for the sprite, the library does the heavy lifting for us!
+3. `createSprite()` is an essential function that is evident throughout the program, the sprite is stored inside a variable and the sprite supports a multitude of functions such as `overlap` and `collide` which are both incredibly useful since we don't have to write the rules for collision for the sprite, the library does the heavy lifting for us!
 
 # Art Style
-Details Here
+To briefly touch on it, we decided to use a mix of images that Tamas created himself plus some basic images that fall under the creative commons license. A list of used assets can be found here.
 
 # Making the world react
-Moving onto the final step, we decided to make sure
+
+At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and we did tie some elements of the game already to the sound such as speed. But we wanted more indication that the user was seeing the music react.
+
+We thought of an idea that we touched in our graphics module, using p5 filters as a way of making already existing assets change and react to our actions, there is a list of filters that can be found here : 
+We also decided that it might a good idea making the background a little more simple but create a more reacting background. We also decided to create a little sun that would change when the treble levels in the song start to appear. 
