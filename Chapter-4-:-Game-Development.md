@@ -28,9 +28,9 @@ We did use placeholder images we found online for some of the earlier prototypes
 
 Our early version of the game can be found here[here] http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/EarlyPrototype/
 
-At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health and even a coin system. However, from the limited testing of this prototype, there is a laundry list of problems that we found : 
+At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health, and even a coin system. However, from the limited testing of this prototype, there is a laundry list of problems that we found : 
 
-- Character seems to be falling under the ground for no apparent reason
+- The character seems to be falling under the ground for no apparent reason
 - Frame Skipping
 - The player doesn't always die
 - Collision issues
@@ -43,11 +43,16 @@ We managed to mostly fix most of these issues we experienced during our testing 
 - Frame Skipping seemed to be caused by the ground bug, we think the frame skipping was another effect.
 - The player not always dying was caused by using `==` instead of `>`, because of the values we used for damage and coins, we made two different values, 10 and 20. The problem occurred when you had 10 health left but you get hit by a 20 health point enemy, it would just end up going under the value.
 - Collision issues seemed to be an ongoing theme of the game and we fixed some of them by adjusting the collision points of the sprites, however, due to the level generation according to sound it's really difficult to find collision bugs since each level will be slightly different for each user.
-- Performance issues were caused not by the loading of things in the draw loop but an issue with the links to soundDesign.js. Because of the way we developed the js files, we made it so that the sound values are updating 60 times a second, now this matches with the gameplay `frameRate` which is 60 frames per second but the soundDesign.js functions where causing a lot of stress on the RAM because it was being added on top of the load. Now we could make the soundDesign.js functions work where they update once a second but it would look very unsmooth, we decided to create a variable called `frameBuffer` and create a loop that resets after 60 counts, and this would make it so that `soundDraw` would only execute 30 times a second which would result in the music processing to run at 30 frames per second and the game running at 60fps. It isn't as smooth but it's a worthy comprmise since we cut a third of our memory usage with the method. 
+- Performance issues were caused not by the loading of things in the draw loop but an issue with the links to soundDesign.js. Because of the way we developed the js files, we made it so that the sound values are updating 60 times a second, now this matches with the gameplay `frameRate` which is 60 frames per second but the soundDesign.js functions where causing a lot of stress on the RAM because it was being added on top of the load. Now we could make the soundDesign.js functions work where they update once a second but it would look very unsmooth, we decided to create a variable called `frameBuffer` and create a loop that resets after 60 counts, and this would make it so that `soundDraw` would only execute 30 times a second which would result in the music processing to run at 30 frames per second and the game running at 60fps. It isn't as smooth but it's a worthy compromise since we cut a third of our memory usage with the method. 
 
 # A quick word on AudioContext
-As of 10/05/2018, there has been a new feature added into 
-
-# Experiments and other ideas
+As of **10/05/2018**, there was an update pushed to Google Chrome which made it so that music wouldn't autoplay without user interaction. This a very strange bug because even when the file is uploaded the program refuses to play the song. It seems to occur only on Chrome and more importantly, there doesn't seem to be a workaround as of yet but using Microsoft Edge and Firefox seems to not have this issue.
 
 # Final tweaks
+We made some final adjustments to the program when compared to prototype.
+- We changed the static background and made it a changing color that reacts to the bass, using HSB color mode we've created a good looking background that makes the game more reactive.
+
+
+# Bonus - Another use case
+This use of the code from SoundDesign.js is not the only bit of integration 
+http://igor.gold.ac.uk/~odime001/Agameofsound/
