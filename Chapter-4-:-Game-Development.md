@@ -1,6 +1,6 @@
 This chapter will detail the development of the game with the library P5JS, the game development will be mentioned at this level plus the final chapter of these development overviews.
 
-A bilbiography is not found at the end of this chapter.
+A **bibliography** is can be found at the end of this chapter.
 
 # Choice of Platformers
 After developing the sound engine we would be using for the game, we came across a tiny problem with our game. We originally envisioned with our proposal that it would be in the style of Super Mario Bros which is slow-paced enough to notice the change in music. However, one thing that became apparent to us is that the user wouldn't be able to feel the speed of the song since they would be in control with left, right and jump which means the tempo of the song might not match with the level.
@@ -22,7 +22,7 @@ There is a lot of custom functions we used that are available in P5.play that ar
 # Art Style
 To briefly touch on it, we decided to use [pixelart](https://www.pixilart.com/draw) which is a browser-based painting program which creates pixel art. With this tool, we started creating assets for everything in the game since we wanted to create a specific style. We made sure that the assets were a high resolution, this is so that the game can scale to higher resolutions and look fine for the most part.
 
-We did use placeholder images we found online for some of the earlier prototypes but the final version of this program contains all original pixel created assests. 
+We did use placeholder images we found online for some of the earlier prototypes but the final version of this program contains all original pixel created assets. 
 
 # Bugs, Bugs, and Bugs
 
@@ -63,5 +63,8 @@ Oliver used the code from this project to work on a Generative Drawing project w
 With this code, Oliver modified it and created the rules around the sound, an example of this can be found here : 
 http://igor.gold.ac.uk/~odime001/Agameofsound/
 
-# Sources : 
-
+# Bibliography : 
+We used a lot of functions from P5.play and other sources : 
+- P5play.molleindustria.org. (2018). Camera Reference. [online] Available at: http://p5play.molleindustria.org/docs/classes/Camera.html [Accessed 7 May 2018].
+- P5play.molleindustria.org. (2018). Group Reference. [online] Available at: http://p5play.molleindustria.org/docs/classes/Group.html [Accessed 7 May 2018].
+- P5play.molleindustria.org. (2018). Sprite Reference. [online] Available at: http://p5play.molleindustria.org/docs/classes/Sprite.html [Accessed 7 May 2018].
