@@ -21,11 +21,11 @@ This project was built on JavaScript, we used multiple JS libraries, including :
 - [p5.play.js](http://p5play.molleindustria.org/), a JS library that specializes in game development, it requires p5js.
 - [p5.sound.js](https://p5js.org/reference/#/libraries/p5.sound), a JS library that specializes in sound, it requires p5js.
 
-In terms of programming tools, we developed the program using : 
-- Brackets, a free code editor which allows for live coding.
-- Atom, a free code editor that has built in Github support which allows for group development
+In terms of development tools, we developed the program using : 
+- [Brackets](http://brackets.io/), a free code editor which allows for live coding.
+- [Pixelart](https://www.pixilart.com/draw), an art program that allows for pixel art that is browser-based and free.
 
-That's all the tools we've used in this project, please continue to the next chapter
+That's all the tools we've used in this project, please continue to the next chapter here
 
 
 
