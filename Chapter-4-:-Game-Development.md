@@ -1,6 +1,6 @@
 This chapter will detail the development of the game with the library P5JS, the game development will be mentioned at this level plus the final chapter of these development overviews.
 
-As usual, a bibliography is at the bottom of the page.
+A bilbiography is not found at the end of this chapter.
 
 # Choice of Platformers
 After developing the sound engine we would be using for the game, we came across a tiny problem with our game. We originally envisioned with our proposal that it would be in the style of Super Mario Bros which is slow-paced enough to notice the change in music. However, one thing that became apparent to us is that the user wouldn't be able to feel the speed of the song since they would be in control with left, right and jump which means the tempo of the song might not match with the level.
@@ -22,11 +22,11 @@ There is a lot of custom functions we used that are available in P5.play that ar
 # Art Style
 To briefly touch on it, we decided to use [pixelart](https://www.pixilart.com/draw) which is a browser-based painting program which creates pixel art. With this tool, we started creating assets for everything in the game since we wanted to create a specific style. We made sure that the assets were a high resolution, this is so that the game can scale to higher resolutions and look fine for the most part.
 
-We did use placeholder images we found online for some of the earlier prototypes but the final version of this program contains everything.
+We did use placeholder images we found online for some of the earlier prototypes but the final version of this program contains all original pixel created assests. 
 
-# Bugs, Bugs and Bugs
+# Bugs, Bugs, and Bugs
 
-Our early version of the game can be found here[here] http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/EarlyPrototype/
+Our early version of the game can be found here[here](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/EarlyPrototype/)
 
 At this point of development, we had a complete game of sorts. It wasn't groundbreaking but it was functional at this point, it had a collision system, health, and even a coin system. However, from the limited testing of this prototype, there is a laundry list of problems that we found : 
 
@@ -51,8 +51,17 @@ As of **10/05/2018**, there was an update pushed to Google Chrome which made it 
 # Final tweaks
 We made some final adjustments to the program when compared to prototype.
 - We changed the static background and made it a changing color that reacts to the bass, using HSB color mode we've created a good looking background that makes the game more reactive.
-
+- Added a weapon feature, which can take out enemies and you have to
 
 # Bonus - Another use case
-This use of the code from SoundDesign.js is not the only bit of integration 
+Code from SoundDesign.js was utilized in a slightly different way.
+
+Oliver used the code from this project to work on a Generative Drawing project which was a recreation of the game of life, an early example of a cellular automaton, you can run a simulation of the original on [playgameoflife.com](https://playgameoflife.com/)
+
+![Imgur](https://i.imgur.com/E6XK6En.png)
+
+With this code, Oliver modified it and created the rules around the sound, an example of this can be found here : 
 http://igor.gold.ac.uk/~odime001/Agameofsound/
+
+# Sources : 
+
