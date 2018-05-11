@@ -27,6 +27,12 @@ We need to make reasonable goals for the project to achieve the proposal. This l
 4. The program must be able to run on **all major browsers** (Chrome, Firefox, Edge) and desktop operating systems (Windows 10, Mac OSX and Linux (Ubuntu)) so any range of user can enjoy the program.
 
 # Bibliography 
-Most of the references found on this page are websites only.
+**All the references** can be found here : 
+
+Player data numbers : 
+1. AudioSurf Steamspy Data. [online] Available at: https://steamspy.com/app/12900 [Accessed 1 May 2018].
+2. AudioShield Steamspy Data. [online] Available at: https://steamspy.com/app/412740 [Accessed 1 May 2018].
+3. AudioSurf 2 Steamspy Data. [online] Available at: https://steamspy.com/app/235800 [Accessed 1 May 2018].
+4. OSU player data. [online] Available at: https://osu.ppy.sh/ [Accessed 1 May 2018].
 
 
