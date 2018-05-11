@@ -1,10 +1,10 @@
 # Introduction
 This chapter will detail the development and design choices we went with the soundDesign.js which is the sound engine that will power our game. There will be a lot of features and implementations that will be required and we also have to guarantee it will work with other javascript files since we are keeping the sound file and game file separate. 
 
-A bilbiography of contents used with this can be found at the bottom.
+A bibliography of contents used with this can be found at the bottom.
 
 # Reuse 
-When it came to designing the sound element, we decided to reuse code that we already did in a graphics exercise, the example is box waves that react to the a song amplitude as the song progresses. The graphics code can be found [here](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/GraphicsExcercise/). Be warned that it's extremely buggy and we are borrowing code from this example to create our sound engine.
+When it came to designing the sound element, we decided to reuse code that we already did in a graphics exercise, the example is box waves that react to the song amplitude as the song progresses. The graphics code can be found [here](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/GraphicsExcercise/). Be warned that it's extremely buggy and we are borrowing code from this example to create our sound engine.
 
 To be more extact, we are borrowing these lines of code : 
 
@@ -36,16 +36,16 @@ We then used code made available on the P5 sound reference and created a wavefor
 # Uploading Functionality
 The hardest part of developing this program was the uploading functionality since it had to communicate with the HTML and the sketch.js file which will hold the game.
 
-The good news is that P5js has a built-in function specifically for file uploading called createFileInput (https://p5js.org/reference/#/p5/createFileInput ) which allows for any file type to be inserted into JavaScript. This function is often used to display images in web browsers however what we wanted to do was to make it a home for music playback.
+The good news is that P5js has a built-in function specifically for file uploading called [createFileInput](https://p5js.org/reference/#/p5/createFileInput) which allows for any file type to be inserted into JavaScript. This function is often used to display images in web browsers however what we wanted to do was to make it a home for music playback.
 
-However, there is minimal if not none documentation on this method, the example found on the reference is for only images so it was difficult to figure out what the function would recognise. The good news is that through trial and error, we figured out that making the function recognise the term `audio`.
+However, there is minimal if not none documentation on this method, the example found on the reference is for only images so it was difficult to figure out what the function would recognize. The good news is that through trial and error, we figured out that making the function recognize the term `audio`.
 
 ![Picture of Function](https://i.imgur.com/f2ww7MY.png)
 
-The good news about this trial and error mishap is that the function supports a wide range of files. We did testing with MP3, WAV and FLAC files. This was a limited test but we were impressed to say the least. There is only one problem with this sound engine.
+The good news about this trial and error mishap is that the function supports a wide range of files. We did testing with MP3, WAV and FLAC files. This was a limited test but we were impressed, to say the least. There is only one problem with this sound engine.
 
 # The preloading curse
-Because of the way P5 sound processes sound, it has to go through the `preload` function or the sound will simply not play or be recieved by other functions and elements of the program. What made this more irratating is that the library has to load in the whole file, which takes a couple of seconds on our computers. 
+Because of the way P5 sound processes sound, it has to go through the `preload` function or the sound will simply not play or be received by other functions and elements of the program. What made this more irritating is that the library has to load in the whole file, which takes a couple of seconds on our computers. 
 
 This might not sound terrible but it might be a much bigger problem if the user is processing a FLAC file which can be very high in file size or the user's computer doesn't have enough performance it could be a wait. We will cover this more in testing later on.
 
@@ -62,4 +62,8 @@ For test purposes, we decided to create a stripped down version of a program. Th
 Here is the [latest version](http://igor.gold.ac.uk/~odime001/CreativeProjectYear1/SoundDesignJsFinal/)
 
 # Bibliography 
+The references here are for websites we used to find functions and other features for our program : 
+- p5.js.sound | reference. [online] Available at: https://p5js.org/reference/#/libraries/p5.sound [Accessed 8 May 2018].
+- Shiffman, D. (2018). 17.1: Loading and Playing - p5.js Sound Tutorial. [online] YouTube. Available at: https://www.youtube.com/watch?v=Pn1g1wjxl_0 [Accessed 1 May 2018].
+
 
