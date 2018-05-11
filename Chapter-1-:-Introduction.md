@@ -1,18 +1,16 @@
 This page is the introduction to the project, this will detail what this development diary covers and the development tools that were used throughout.
 
-Our proposal can be found here if you haven't already read it.
-
 All of the development we made with the program was done through Github, the project is open which means you can look at the coding development and see what changes we have made. The changes and development struggles are detailed in this section of the wiki.
 
 # Development
-This folder in the Github wiki will detail all of the things about the creative process, decision making and other things we had to achieve for our program. All of the pages in the wiki include a bibliography.
+This folder in the Github wiki will detail all of the things about the creative process, decision making and other things we had to achieve for our program. All of the pages in the wiki include a bibliography if needed.
 
 Chapters of the development : 
-   1. [Chapter 1 : What is it](https://github.com/effeect/Year1Project/wiki/Chapter-1-:-What-is-it%3F)
-   2. [Chapter 2 : Audiences, outcomes and research](https://github.com/effeect/Year1Project/wiki/Chapter-2-:-Intended-audience,-intended-outcomes-and-Background-Research)
-   3. [Chapter 3 : soundDesign.js Development (Creative Process)](https://github.com/effeect/Year1Project/wiki/Chapter-3-:-soundDesign.js-Development-(Creative-Process))
+   1. [Chapter 1 : Introduction](https://github.com/effeect/Year1Project/wiki/Chapter-1-:-Introduction)
+   2. [Chapter 2 : Audiences and outcomes](https://github.com/effeect/Year1Project/wiki/Chapter-2-:-Intended-audience-and-outcomes)
+   3. [Chapter 3 : soundDesign.js](https://github.com/effeect/Year1Project/wiki/Chapter-3-:-soundDesign.js)
    4. [Chapter 4 : Game Development](https://github.com/effeect/Year1Project/wiki/Chapter-4-:-Game-Development)
-   5. [Chapter 5 : Final Development](https://github.com/effeect/Year1Project/wiki/Chapter-5-:-Final-Development)
+   5. [Chapter 5 : Evaluation](https://github.com/effeect/Year1Project/wiki/Chapter-5-:-Evaluation)
 
 # Tools and equipment
 This project was built on JavaScript, we used multiple JS libraries, including : 
